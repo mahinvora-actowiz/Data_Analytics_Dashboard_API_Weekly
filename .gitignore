@@ -1,0 +1,7 @@
+.env
+Data
+
+__pycache__/
+logs
+Data.zip
+scheduler.log
